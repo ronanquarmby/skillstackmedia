@@ -1,0 +1,19 @@
+{
+  "name": "Skill Stack Media LLC",
+  "short_name": "Skill Stack",
+  "description": "Social media content management for companies and creators.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3efe7",
+  "theme_color": "#10241d",
+  "lang": "en-US",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
